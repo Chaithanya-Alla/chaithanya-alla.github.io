@@ -13,6 +13,6 @@ export const profile = {
     { label: "Email", text: "allachaithanya@gmail.com", href: "mailto:allachaithanya@gmail.com" },
     { label: "Phone", text: "551-358-3061", href: "tel:+15513583061" },
     { label: "LinkedIn", text: "chaithanya-alla", href: "https://www.linkedin.com/in/chaithanya-alla-06b75660/" },
-    { label: "GitHub", text: "Chaitu1321", href: "https://github.com/Chaitu1321" },
+    { label: "GitHub", text: "Chaithanya-Alla", href: "https://github.com/Chaithanya-Alla" },
   ],
 };
