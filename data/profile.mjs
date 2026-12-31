@@ -2,7 +2,7 @@
 export const profile = {
   name: "Chaithanya Alla",
   // The address the site is served from, without a trailing slash.
-  siteUrl: "https://chaithanyaalla.github.io",
+  siteUrl: "https://chaithanya-alla.github.io",
   line: "Leading the team, still writing the code",
   intro: [
     "I'm a technical lead manager at Great American Insurance Group, working across .NET, Angular, Snowflake and AI. Before this I led a team of more than 30 at Fifth Third Bank.",
