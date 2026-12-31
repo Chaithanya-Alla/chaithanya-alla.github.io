@@ -1,9 +1,8 @@
 // Home page copy, contact links and site-wide settings.
 export const profile = {
   name: "Chaithanya Alla",
-  // The address the site is served from, without a trailing slash. If the repository is
-  // renamed to chaitu1321.github.io, change this to "https://chaitu1321.github.io".
-  siteUrl: "https://chaitu1321.github.io/ChaithanyaAlla.github.io",
+  // The address the site is served from, without a trailing slash.
+  siteUrl: "https://chaithanyaalla.github.io",
   line: "Leading the team, still writing the code",
   intro: [
     "I'm a technical lead manager at Great American Insurance Group, working across .NET, Angular, Snowflake and AI. Before this I led a team of more than 30 at Fifth Third Bank.",
